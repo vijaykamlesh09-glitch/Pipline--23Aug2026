@@ -8,6 +8,9 @@ rgkv = {
     name     = "kamrg2"
     location = "westus"
   }
+  rg3 = {
+    name     = "kamrg3"
+    location = "westus"
 }
 
 
