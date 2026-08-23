@@ -14,7 +14,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: Environment
+        working-directory: Enviorment
 
     steps:
       - name: Checkout Repository
